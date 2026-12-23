@@ -1,0 +1,40 @@
+Dokter|Rumah Sakit|Guru|Sekolah|Buku|Murid|Ujian|tempat bekerja
+Kunci|Pintu|Kata Sandi|Akun|Huruf|Rahasia|Layar|alat untuk membuka
+Pisau|Memotong|Timbangan|Menimbang|Berat|Kilogram|Pasar|alat dan gunanya
+Gudang|Barang|Perpustakaan|Buku|Pustakawan|Membaca|Rak|tempat dan isinya
+Lapar|Makan|Haus|Minum|Air|Gelas|Kering|keadaan dan obatnya
+Jam|Waktu|Termometer|Suhu|Demam|Panas|Dokter|alat ukur dan yang diukur
+Ban|Mobil|Kaki|Manusia|Sepatu|Jalan|Lari|bagian untuk bergerak
+Benang|Kain|Kayu|Meja|Hutan|Gergaji|Tukang|bahan dan hasil jadinya
+Kasir|Uang|Pustakawan|Buku|Rak|Sunyi|Kartu|petugas dan yang diurusnya
+Panen|Petani|Gaji|Karyawan|Uang|Bank|Kantor|yang diterima dan penerimanya
+Helm|Kepala|Sarung Tangan|Tangan|Dingin|Kain|Jari|pelindung dan bagian yang dilindungi
+Api|Asap|Hujan|Genangan|Awan|Payung|Mendung|sebab dan akibat
+Sopir|Truk|Pilot|Pesawat|Bandara|Awan|Tiket|pengemudi dan kendaraannya
+Bulan|Tahun|Hari|Minggu|Pagi|Kalender|Jam|bagian dan keseluruhan
+Pabrik|Produksi|Toko|Penjualan|Pembeli|Etalase|Harga|tempat dan kegiatan utamanya
+Mata|Melihat|Telinga|Mendengar|Suara|Anting|Bising|indra dan gunanya
+Palu|Paku|Obeng|Sekrup|Tukang|Besi|Lubang|alat dan benda yang dikerjakan
+Ulat|Kupu-kupu|Berudu|Katak|Kolam|Ikan|Telur|bentuk muda dan dewasa
+Kepala Sekolah|Sekolah|Manajer|Perusahaan|Rapat|Gaji|Karyawan|pemimpin dan yang dipimpin
+Sapu|Lantai|Sikat Gigi|Gigi|Mulut|Pasta|Bersih|alat pembersih dan yang dibersihkan
+Nelayan|Ikan|Penambang|Emas|Tambang|Helm|Toko|pekerja dan yang dicarinya
+Susu|Keju|Kedelai|Tahu|Sawah|Putih|Sapi|bahan dan olahannya
+Penulis|Novel|Komponis|Lagu|Piano|Penyanyi|Panggung|pencipta dan karyanya
+Atap|Rumah|Tutup|Botol|Air|Plastik|Minum|penutup dan bendanya
+Lebah|Madu|Sapi|Susu|Rumput|Kandang|Peternak|hewan dan yang dihasilkannya
+Kompas|Arah|Penggaris|Panjang|Berat|Sekolah|Lurus|alat dan yang ditunjukkan
+Bensin|Motor|Listrik|Kulkas|Kabel|Dingin|Tagihan|tenaga dan alat yang memakainya
+Dingin|Jaket|Silau|Kacamata Hitam|Matahari|Mata|Terang|gangguan dan penangkalnya
+Huruf|Kata|Kata|Kalimat|Buku|Pena|Bahasa|bagian penyusun dan hasil susunannya
+Siang|Malam|Terang|Gelap|Lampu|Bulan|Sore|pasangan berlawanan
+Wartawan|Berita|Koki|Masakan|Dapur|Pisau|Restoran|pekerja dan hasil kerjanya
+Stasiun|Kereta|Pelabuhan|Kapal|Laut|Nakhoda|Ombak|tempat singgah kendaraan
+Sedih|Menangis|Gembira|Tertawa|Lucu|Hadiah|Senang|perasaan dan ungkapannya
+Kertas|Rim|Telur|Lusin|Ayam|Pecah|Kotak|benda dan satuan hitungnya
+Lurah|Kelurahan|Camat|Kecamatan|Kabupaten|Desa|Warga|pejabat dan wilayahnya
+Benih|Tanaman|Telur|Ayam|Sarang|Bulu|Dadar|asal dan yang tumbuh darinya
+Dompet|Uang|Lemari|Pakaian|Kayu|Kamar|Pintu|wadah dan isinya
+Rem|Berhenti|Gas|Melaju|Mesin|Asap|Bensin|alat dan akibat dipakainya
+Penjahit|Jarum|Pelukis|Kuas|Lukisan|Warna|Pameran|pekerja dan alatnya
+Obat|Apotek|Roti|Toko Roti|Tepung|Oven|Sarapan|barang dan tempat menjualnya

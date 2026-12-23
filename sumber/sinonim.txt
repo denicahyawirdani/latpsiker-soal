@@ -1,0 +1,60 @@
+CERMAT|teliti|cepat|mewah|pandai
+GIGIH|ulet|keras|kaku|berani
+LUGAS|apa adanya|berbelit|kasar|halus
+ABSAH|sah|batal|ragu|penting
+AKURAT|tepat|cepat|dekat|lengkap
+EFISIEN|hemat tenaga dan waktu|serba cepat|serba mahal|serba banyak
+KONSISTEN|tetap|berubah|keras|lambat
+PROSEDUR|tata cara|hasil|tujuan|jadwal
+INSTRUKSI|perintah|laporan|keluhan|pertanyaan
+EVALUASI|penilaian|perencanaan|pelaksanaan|pembelian
+KENDALA|hambatan|peluang|sarana|sasaran
+TARGET|sasaran|alat|hasil|bahan
+DISPENSASI|keringanan|hukuman|larangan|tambahan
+KOMPETEN|cakap|rajin|jujur|sopan
+INOVASI|pembaruan|peniruan|perbaikan alat|penghapusan
+VALID|sahih|palsu|lama|rumit
+ANJURAN|saran|larangan|paksaan|teguran
+BONAFIDE|tepercaya|terkenal|mewah|murah
+ESENSI|inti|bentuk|awal|akibat
+FLEKSIBEL|luwes|kaku|licin|lemah
+HIRAUKAN|pedulikan|abaikan|jauhi|lupakan
+IMBALAN|upah|denda|pajak|utang
+JEDA|selang|mulai|akhir|ulang
+KOLEKTIF|bersama|sendiri|bergantian|terpilih
+LAZIM|biasa|aneh|wajib|langka
+MUTAKHIR|terbaru|terakhir dipakai|terbaik|termahal
+NIHIL|kosong|penuh|sedikit|cukup
+OPTIMAL|terbaik|terbanyak|tercepat|termurah
+PASIF|tidak giat|tidak pandai|tidak sopan|tidak hadir
+RELEVAN|berkaitan|bertentangan|berulang|bergantian
+SIMULASI|peragaan tiruan|ujian akhir|rapat singkat|catatan harian
+TENTATIF|belum pasti|sudah tetap|sangat penting|serba cepat
+URGEN|mendesak|sepele|rahasia|rutin
+VERIFIKASI|pemeriksaan kebenaran|penyusunan laporan|pengiriman barang|pencatatan harga
+AGENDA|acara|keputusan|peserta|ruangan
+DEDIKASI|pengabdian|pendidikan|keahlian|kedudukan
+EKSPEDISI|pengiriman barang|penyimpanan barang|pembuatan barang|penjualan barang
+INVENTARIS|daftar barang milik|daftar gaji|daftar hadir|daftar harga
+KUANTITAS|jumlah|mutu|bentuk|harga
+KUALITAS|mutu|jumlah|ukuran|berat
+REKAPITULASI|ringkasan jumlah|rincian rencana|perubahan jadwal|pembagian tugas
+SORTIR|memilah|menumpuk|membungkus|menimbang
+DISTRIBUSI|penyaluran|pengumpulan|penyimpanan|pengolahan
+REVISI|perbaikan|pembatalan|pengesahan|penggandaan
+SINKRON|serentak|terpisah|berurutan|terlambat
+TELATEN|sabar dan teliti|cepat dan asal|kuat dan berani|pandai bicara
+WEWENANG|hak bertindak|kewajiban membayar|cara bekerja|tempat bertugas
+LALAI|lengah|malas|lambat|bodoh
+TANGKAS|cekatan|kuat|tinggi|tenang
+PROAKTIF|bertindak sebelum diminta|menunggu perintah|banyak bicara|suka menolak
+INTEGRITAS|kejujuran yang teguh|kepandaian berhitung|kekuatan badan|kecepatan kerja
+KONTRIBUSI|sumbangan|permintaan|pungutan|keberatan
+MANIPULASI|rekayasa curang|perawatan rutin|pencatatan jujur|pembagian rata
+NOMINAL|nilai uang|nama barang|jenis pajak|batas waktu
+OTORISASI|pemberian izin|penolakan izin|penundaan izin|pencarian izin
+PRIORITAS|yang didahulukan|yang ditinggalkan|yang diulang|yang disimpan
+RETUR|pengembalian barang|penambahan barang|pemotongan harga|penukaran uang
+STAGNAN|tidak bergerak|naik pesat|turun tajam|naik turun
+TOLERANSI|batas yang dibolehkan|batas waktu tidur|hukuman ringan|janji lisan
+VOLUME|isi|berat|panjang|harga
