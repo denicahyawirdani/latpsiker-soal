@@ -245,13 +245,9 @@ def lajur(i, nama, arah, pindah, selang, detik, panjang, bs, bd, baik, cukup, pe
     return {"id": i, "nama": nama, "bentuk": "lajur", "baik": baik, "cukup": cukup, "penjelasan": penjelasan, "instruksi": instruksi,
             "lajur": {"selang": selang, "detik": detik, "panjang": panjang, "pindah": pindah, "arah": arah, "belajarSelang": bs, "belajarDetik": bd}}
 CARA_JUMLAH = "Tulis digit terakhirnya saja (8 + 7 = 15, tulis 5).\nAda 9: angka lain turun 1. Ada 8: turun 2. Ada 7: turun 3."
-def butir(*x): return [{"teks": t, "bobot": w, "saran": s} for t, w, s in x]
-def gambar(i, nama, penjelasan, instruksi, daftar):
-    return {"id": i, "nama": nama, "bentuk": "gambar", "detik": 600, "baik": 75, "cukup": 50, "penjelasan": penjelasan, "instruksi": instruksi, "butir": daftar}
+# Tes Gambar, Tes Konsistensi, Panduan Gambar, dan pernyataan disalin dari repo aplikasi (folder alat/)
+tambahan = json.loads((SUMBER / "tambahan.json").read_text())
 
-UMUM = [("Garis tegas, tidak banyak dihapus atau diulang", 2, "Tarik garis sekali dengan mantap. Kurangi menghapus."),
-        ("Gambar selesai sebelum waktu habis", 2, "Buat bentuk utama dulu, detail belakangan."),
-        ("Kertas tidak diputar-putar saat menggambar", 1, "Biarkan kertas tetap tegak.")]
 jenis = [
     pilihan("aritmatika", "Aritmatika", "aritmatika", 20, 600, "Hitung tambah, kurang, kali, bagi. Pecah angka besar jadi puluhan dan satuan.", PILIH),
     pilihan("desimal", "Desimal dan Pecahan", "desimal", 15, 600, "Samakan banyak angka di belakang koma sebelum menambah atau mengurang.", PILIH),
@@ -266,28 +262,7 @@ jenis = [
           "Jumlahkan dua angka yang berdekatan dari bawah ke atas. Isikan digit terakhirnya saja. Lajur berpindah otomatis."),
     lajur("koran", "Tes Koran", "atas", False, 20, 180, 60, 2, 30, 150, 100, CARA_JUMLAH,
           "Jumlahkan dua angka yang berdekatan dari atas ke bawah. Isikan digit terakhirnya saja. Garis penanda muncul berkala. Lanjutkan terus."),
-    gambar("warteg", "Warteg", "Delapan kotak berisi tanda awal. Lanjutkan tiap tanda menjadi gambar.",
-           "Buat 8 kotak di kertas. Isi tanda awal seperti lembar tes, lalu lanjutkan menjadi gambar. Tulis urutan pengerjaan dan judul tiap gambar.",
-           butir(("Kedelapan kotak terisi", 3, "Isi semua kotak, walau sederhana."),
-                 ("Tanda awal menjadi bagian dari gambar", 3, "Sambungkan gambar ke titik atau garis yang sudah ada."),
-                 ("Gambar antar kotak tidak diulang", 2, "Buat tema berbeda di tiap kotak."),
-                 ("Ada gambar benda mati dan makhluk hidup", 1, "Campurkan benda, tumbuhan, hewan, atau orang."),
-                 ("Tiap gambar diberi judul dan urutan", 1, "Tulis nomor urut dan judul singkat."), *UMUM)),
-    gambar("pohon", "Gambar Pohon", "Gambar satu pohon berkayu yang utuh.",
-           "Di kertas kosong, gambar satu pohon berkayu. Bukan bambu, pisang, kelapa, cemara, atau rumput.",
-           butir(("Pohon berkayu (bukan bambu, pisang, kelapa, atau cemara)", 3, "Pilih pohon seperti mangga atau jambu."),
-                 ("Ada akar, batang, dahan, ranting, dan daun", 3, "Gambar kelima bagian itu."),
-                 ("Tinggi gambar memenuhi setidaknya setengah kertas", 2, "Perbesar gambar."),
-                 ("Posisinya kira-kira di tengah kertas", 2, "Mulai dari tengah, sisakan ruang di sekeliling."),
-                 ("Nama pohon dituliskan", 1, "Tulis nama pohonnya."), *UMUM)),
-    gambar("orang", "Gambar Orang", "Gambar satu orang utuh yang sedang melakukan sesuatu.",
-           "Di kertas kosong, gambar satu orang utuh dari kepala sampai kaki yang sedang beraktivitas. Tulis usia, jenis kelamin, dan kegiatannya.",
-           butir(("Badan utuh dari kepala sampai kaki", 3, "Jangan potong di dada atau lutut."),
-                 ("Wajah lengkap: mata, hidung, mulut, telinga", 2, "Lengkapi bagian wajah."),
-                 ("Tangan terlihat beserta jarinya", 2, "Jangan sembunyikan tangan di saku atau belakang."),
-                 ("Sedang melakukan kegiatan yang jelas", 3, "Gambarkan alat atau gerak kerjanya."),
-                 ("Usia, jenis kelamin, dan kegiatan dituliskan", 1, "Tambahkan keterangan singkat."), *UMUM)),
-]
+] + tambahan["jenis"]
 
 posisi = [
     ("op", "Manufaktur", "Operator Produksi", "kraepelin logika ketelitian aritmatika pohon"),
@@ -301,8 +276,9 @@ posisi = [
     ("admgud", "Warehouse", "Admin Gudang", "koran ketelitian cerita desimal warteg"),
 ]
 
-VERSI = 1
-bank = {"skema": 1, "versi": VERSI, "jenis": jenis,
-        "posisi": [{"id": i, "industri": d, "nama": n, "paket": p.split()} for i, d, n, p in posisi], "soal": soal}
+VERSI = 2
+bank = {"skema": 2, "versi": VERSI, "jenis": jenis,
+        "posisi": [{"id": i, "industri": d, "nama": n, "paket": p.split() + ["konsistensi"]} for i, d, n, p in posisi], "soal": soal,
+        "panduan": tambahan["panduan"], "pernyataan": tambahan["pernyataan"]}
 (SUMBER.parent / "bank.json").write_text(json.dumps(bank, ensure_ascii=False, separators=(",", ":")) + "\n")
 print({t: sum(s["tes"] == t for s in soal) for t in ["verbal", "cerita", "ketelitian", "logika", "spasial"]}, len(soal))
